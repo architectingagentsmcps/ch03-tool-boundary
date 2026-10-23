@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "chapter": 3,
+  "checks": [
+    "actual MCP arithmetic 0.0.0.0/0",
+    "actual MCP arithmetic 192.0.2.17/26",
+    "actual MCP arithmetic 192.0.2.0/31",
+    "actual MCP arithmetic 192.0.2.1/32",
+    "invalid API input rejected 192.0.2.1/33",
+    "invalid API input rejected 2001:db8::1/64"
+  ],
+  "artifacts": {},
+  "scope": "Real deterministic author-machine Compose rehearsal, not production qualification"
+}
